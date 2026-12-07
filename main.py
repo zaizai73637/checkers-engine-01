@@ -73,7 +73,7 @@ def ap(a,b,c,d,sd,mv):
   else:c&=~(1<<s);c|=1<<e
   a&=~cm;b&=~cm
  return a,b,c,d
-TT={};N=[0];BUD=45000
+TT={};N=[0];BUD=60000
 class Ab(Exception):pass
 def qs(a,b,c,d,sd,x,y,pl):
  N[0]+=1
@@ -81,7 +81,7 @@ def qs(a,b,c,d,sd,x,y,pl):
  v=ev(a,b,c,d,sd)
  if v>=y:return y
  if v>x:x=v
- if pl>10:return x
+ if pl>12:return x
  for mv in gn(a,b,c,d,sd,1):
   w=-qs(*ap(a,b,c,d,sd,mv),1-sd,-y,-x,pl+1)
   if w>=y:return y
